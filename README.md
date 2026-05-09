@@ -2,6 +2,8 @@
 
 A minimal Node.js example showing how to scrape Walmart product listings using the [Walmart Listings Scraper](https://apify.com/piotrv1001/walmart-listings-scraper) actor on Apify. Instead of building a scraper from scratch (handling proxies, anti-bot, rendering, pagination), this example calls a ready-made Apify actor and prints the results.
 
+![Walmart Listings Scraper results](./walmart_results.png)
+
 ## What this example does
 
 - Calls the `piotrv1001/walmart-listings-scraper` actor on Apify
