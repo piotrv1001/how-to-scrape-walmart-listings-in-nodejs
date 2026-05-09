@@ -1,0 +1,22 @@
+{
+  "name": "walmart-scraper-nodejs-example",
+  "version": "1.0.0",
+  "description": "How to scrape Walmart product listings in Node.js using the Apify Walmart Listings Scraper actor.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "walmart",
+    "scraper",
+    "web-scraping",
+    "apify",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "apify-client": "^2.9.0",
+    "dotenv": "^16.4.5"
+  }
+}
